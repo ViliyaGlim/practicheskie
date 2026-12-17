@@ -1,0 +1,3002 @@
+[
+    {
+        "booking_uuid": "d7268bb1-cd97-4447-87b7-ae47cea4d475",
+        "guest": "Dominique",
+        "room_type": "Одноместный",
+        "check_in_date": "04.10.2026",
+        "nights": 3,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 104
+    },
+    {
+        "booking_uuid": "9bb97708-ccf5-4f62-945f-a169b47cf44e",
+        "guest": "Wilmer",
+        "room_type": "Двухместный",
+        "check_in_date": "24.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 107
+    },
+    {
+        "booking_uuid": "1ffc48b3-3938-4693-a815-a08570051d68",
+        "guest": "Vilma",
+        "room_type": "Семейный",
+        "check_in_date": "03.11.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 94
+    },
+    {
+        "booking_uuid": "c7de0d9b-ceab-421d-888e-2a4aa4434226",
+        "guest": "Patria",
+        "room_type": "Смежный",
+        "check_in_date": "21.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "c7ea7672-7146-4aae-93b4-96bd25527d6a",
+        "guest": "Laci",
+        "room_type": "Студия",
+        "check_in_date": "07.10.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 53
+    },
+    {
+        "booking_uuid": "0f620f26-8a3f-46de-98a1-3610575aa63d",
+        "guest": "Freddie",
+        "room_type": "Смежный",
+        "check_in_date": "10.11.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 100
+    },
+    {
+        "booking_uuid": "8309f4bc-6cda-40c8-a88f-6542282fcac7",
+        "guest": "Garry",
+        "room_type": "Студия",
+        "check_in_date": "05.11.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 81
+    },
+    {
+        "booking_uuid": "50a544bc-adad-49d0-99e0-3294a9448b60",
+        "guest": "Aiko",
+        "room_type": "Апартаменты",
+        "check_in_date": "10.10.2026",
+        "nights": 7,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "f0c0652c-1530-4f1f-830e-e44f8af8aa1c",
+        "guest": "Shirley",
+        "room_type": "Смежный",
+        "check_in_date": "17.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 85
+    },
+    {
+        "booking_uuid": "cfff0d55-feb6-487f-8cfa-83771df95f51",
+        "guest": "Garry",
+        "room_type": "Студия",
+        "check_in_date": "06.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 35
+    },
+    {
+        "booking_uuid": "6777b4b2-b00e-4b6a-ab2b-8f3372c9d9d4",
+        "guest": "Creola",
+        "room_type": "Апартаменты",
+        "check_in_date": "13.10.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 34
+    },
+    {
+        "booking_uuid": "78acc62b-165b-44e2-ac9e-3d75686b4722",
+        "guest": "Rueben",
+        "room_type": "Смежный",
+        "check_in_date": "23.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "22f047a8-d0f6-42a2-94dc-dd9e7b07c523",
+        "guest": "Tanja",
+        "room_type": "Студия",
+        "check_in_date": "28.10.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 109
+    },
+    {
+        "booking_uuid": "b00c3111-5c84-4fca-838b-16f8e173c830",
+        "guest": "Kiyoko",
+        "room_type": "Апартаменты",
+        "check_in_date": "28.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 116
+    },
+    {
+        "booking_uuid": "240427f6-1124-4a19-b62f-054bfacb4ef4",
+        "guest": "Javier",
+        "room_type": "Студия",
+        "check_in_date": "08.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 118
+    },
+    {
+        "booking_uuid": "0c33b20b-0df9-408d-8cd1-8ec72105dd0a",
+        "guest": "Issac",
+        "room_type": "Апартаменты",
+        "check_in_date": "20.10.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 77
+    },
+    {
+        "booking_uuid": "7d96a3e8-afda-4cac-a3cd-1c9a86ff99c6",
+        "guest": "Maragret",
+        "room_type": "Двухместный",
+        "check_in_date": "25.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 47
+    },
+    {
+        "booking_uuid": "6009a101-a958-4501-9d12-5ae3498de0d6",
+        "guest": "Sarina",
+        "room_type": "Студия",
+        "check_in_date": "24.11.2026",
+        "nights": 4,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "6608cc4f-6749-4b9d-9e5f-4dcbc69f9eaf",
+        "guest": "Cecil",
+        "room_type": "Апартаменты",
+        "check_in_date": "22.11.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 78
+    },
+    {
+        "booking_uuid": "814a61c2-59a7-4d80-a457-bb0be3518b93",
+        "guest": "Scotty",
+        "room_type": "Семейный",
+        "check_in_date": "10.10.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 78
+    },
+    {
+        "booking_uuid": "707f18ac-9722-435e-9132-1b2230bf1beb",
+        "guest": "Kanisha",
+        "room_type": "Смежный",
+        "check_in_date": "13.10.2026",
+        "nights": 5,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 36
+    },
+    {
+        "booking_uuid": "d7a8ab6b-e85c-4ba0-87a5-46b848498b71",
+        "guest": "Fransisca",
+        "room_type": "Смежный",
+        "check_in_date": "07.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 46
+    },
+    {
+        "booking_uuid": "8a5a7f60-4746-4bae-a168-e1b82a0cc40b",
+        "guest": "Tamika",
+        "room_type": "Студия",
+        "check_in_date": "03.10.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 44
+    },
+    {
+        "booking_uuid": "18f0e6ff-9a00-4f75-8250-ce60ffc09212",
+        "guest": "Johnie",
+        "room_type": "Апартаменты",
+        "check_in_date": "07.10.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 59
+    },
+    {
+        "booking_uuid": "6cb9a1c0-64bf-46f1-a723-40ad17dea499",
+        "guest": "Candis",
+        "room_type": "Смежный",
+        "check_in_date": "28.11.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 46
+    },
+    {
+        "booking_uuid": "aa91e971-16ff-493c-b36f-ea9e0d5decf6",
+        "guest": "Perry",
+        "room_type": "Студия",
+        "check_in_date": "08.11.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 62
+    },
+    {
+        "booking_uuid": "bf2ddd59-d364-4417-8812-8cc6fce79dfd",
+        "guest": "Reuben",
+        "room_type": "Апартаменты",
+        "check_in_date": "20.11.2026",
+        "nights": 3,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 47
+    },
+    {
+        "booking_uuid": "1820d16a-140b-4254-a340-adce5f10a0d8",
+        "guest": "Ricardo",
+        "room_type": "Смежный",
+        "check_in_date": "26.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "7ce02b15-d2a4-4b7c-aacf-22a6b85f19fd",
+        "guest": "Mozell",
+        "room_type": "Студия",
+        "check_in_date": "10.11.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 84
+    },
+    {
+        "booking_uuid": "e6f99163-2236-41bb-b3bb-5bbc525c09a6",
+        "guest": "Broderick",
+        "room_type": "Апартаменты",
+        "check_in_date": "08.10.2026",
+        "nights": 7,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 64
+    },
+    {
+        "booking_uuid": "aca28b0d-4987-4996-ad79-43220985c153",
+        "guest": "Manuela",
+        "room_type": "Студия",
+        "check_in_date": "08.11.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 100
+    },
+    {
+        "booking_uuid": "0d4a7464-36cf-45b1-a5ca-8caff3cc0e2c",
+        "guest": "Collin",
+        "room_type": "Апартаменты",
+        "check_in_date": "01.10.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 81
+    },
+    {
+        "booking_uuid": "d14169dd-2e3c-45bf-8a87-c83231d8431b",
+        "guest": "Karleen",
+        "room_type": "Смежный",
+        "check_in_date": "27.10.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 66
+    },
+    {
+        "booking_uuid": "7e4ef528-7b01-4d9b-83bd-a8a921ce4fc2",
+        "guest": "Claudie",
+        "room_type": "Студия",
+        "check_in_date": "24.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 41
+    },
+    {
+        "booking_uuid": "97aa3126-9173-4436-9761-74d1dd235848",
+        "guest": "Collin",
+        "room_type": "Апартаменты",
+        "check_in_date": "25.11.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 94
+    },
+    {
+        "booking_uuid": "0d0ed1de-c6cf-4bd0-a8ab-d9265d872331",
+        "guest": "Virgen",
+        "room_type": "Смежный",
+        "check_in_date": "12.11.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 72
+    },
+    {
+        "booking_uuid": "56588971-ff28-4384-ba91-d1745b6936a5",
+        "guest": "Elmer",
+        "room_type": "Студия",
+        "check_in_date": "05.10.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "9e7a3d29-3877-48cb-87ee-8d85abeb5f4c",
+        "guest": "Rolf",
+        "room_type": "Апартаменты",
+        "check_in_date": "06.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 62
+    },
+    {
+        "booking_uuid": "324db987-d934-4a8d-a28b-1b1e1edc789c",
+        "guest": "Garfield",
+        "room_type": "Семейный",
+        "check_in_date": "10.10.2026",
+        "nights": 6,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 110
+    },
+    {
+        "booking_uuid": "19910c57-f8d0-4249-8d4f-c659be1c22cc",
+        "guest": "Genaro",
+        "room_type": "Смежный",
+        "check_in_date": "04.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 116
+    },
+    {
+        "booking_uuid": "bf5b43dc-cbd3-4893-aa65-e63bd70f8db0",
+        "guest": "Felicidad",
+        "room_type": "Студия",
+        "check_in_date": "17.11.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 105
+    },
+    {
+        "booking_uuid": "90eeaf1e-6e99-4d2f-927d-3bf0d42d3610",
+        "guest": "Joana",
+        "room_type": "Апартаменты",
+        "check_in_date": "15.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 40
+    },
+    {
+        "booking_uuid": "7b225e46-2ef7-4cae-bebd-725680b5b458",
+        "guest": "Frieda",
+        "room_type": "Смежный",
+        "check_in_date": "10.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 79
+    },
+    {
+        "booking_uuid": "e731e95e-8c89-4751-a7a8-10b2ab888a76",
+        "guest": "Eufemia",
+        "room_type": "Студия",
+        "check_in_date": "14.11.2026",
+        "nights": 4,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 112
+    },
+    {
+        "booking_uuid": "70dfb101-7aba-4916-85fa-ce864337672b",
+        "guest": "Rashad",
+        "room_type": "Апартаменты",
+        "check_in_date": "24.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 117
+    },
+    {
+        "booking_uuid": "a298a84c-d3be-44e4-8c18-772ecceff281",
+        "guest": "Jarvis",
+        "room_type": "Студия",
+        "check_in_date": "10.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 44
+    },
+    {
+        "booking_uuid": "a6bb5642-87d5-42df-8316-c150a2804f4e",
+        "guest": "Anya",
+        "room_type": "Апартаменты",
+        "check_in_date": "20.10.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "70a76978-7e48-4186-af22-573b777ffd7f",
+        "guest": "Miguel",
+        "room_type": "Студия",
+        "check_in_date": "22.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "a6460f05-6916-48fe-a3a6-e4d9f92c12cd",
+        "guest": "Tanika",
+        "room_type": "Апартаменты",
+        "check_in_date": "01.11.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 106
+    },
+    {
+        "booking_uuid": "7ba8c6ad-438a-4b53-8a7b-450bc40aee91",
+        "guest": "Carlton",
+        "room_type": "Одноместный",
+        "check_in_date": "17.11.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 69
+    },
+    {
+        "booking_uuid": "6169aa02-c4cc-4923-9867-f48dd15f0eb0",
+        "guest": "Ramiro",
+        "room_type": "Двухместный",
+        "check_in_date": "28.11.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 87
+    },
+    {
+        "booking_uuid": "cc3aa2f4-3567-465e-a243-39d29fa00e60",
+        "guest": "Calandra",
+        "room_type": "Студия",
+        "check_in_date": "13.10.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 82
+    },
+    {
+        "booking_uuid": "50f50c65-8112-48e0-af8b-7082e33c3ecb",
+        "guest": "Remedios",
+        "room_type": "Апартаменты",
+        "check_in_date": "04.11.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 35
+    },
+    {
+        "booking_uuid": "7df4985d-4706-4096-92b6-e1f82504939c",
+        "guest": "Deloise",
+        "room_type": "Семейный",
+        "check_in_date": "16.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 45
+    },
+    {
+        "booking_uuid": "f149b070-4bd2-409a-93d8-3317f2eab22f",
+        "guest": "Hertha",
+        "room_type": "Смежный",
+        "check_in_date": "26.10.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "833bf0b3-4126-404a-a940-5b4804fa1e0b",
+        "guest": "Parker",
+        "room_type": "Студия",
+        "check_in_date": "02.11.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 72
+    },
+    {
+        "booking_uuid": "ce373540-a70f-4e3b-ad99-7a1ab6405c48",
+        "guest": "Candie",
+        "room_type": "Апартаменты",
+        "check_in_date": "21.10.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 91
+    },
+    {
+        "booking_uuid": "596a9a67-7f4a-432e-aeba-497728bc4ec1",
+        "guest": "Kirstie",
+        "room_type": "Смежный",
+        "check_in_date": "07.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 105
+    },
+    {
+        "booking_uuid": "49f6a6ef-da2e-46ff-9891-225ce0d3feb6",
+        "guest": "Sean",
+        "room_type": "Студия",
+        "check_in_date": "12.11.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 47
+    },
+    {
+        "booking_uuid": "1d7601d0-f122-49fd-93a2-1f1a8cc23e3e",
+        "guest": "Jamie",
+        "room_type": "Апартаменты",
+        "check_in_date": "20.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 54
+    },
+    {
+        "booking_uuid": "3a79a9e8-3523-4c7e-aee2-52b7ec2d2116",
+        "guest": "Francoise",
+        "room_type": "Студия",
+        "check_in_date": "14.10.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 90
+    },
+    {
+        "booking_uuid": "a0d199b3-9bb8-4a4d-a42d-c8fe717606eb",
+        "guest": "Adriene",
+        "room_type": "Апартаменты",
+        "check_in_date": "17.11.2026",
+        "nights": 3,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 111
+    },
+    {
+        "booking_uuid": "7a048cf0-2aec-49b1-8068-4067fe154abf",
+        "guest": "Donetta",
+        "room_type": "Двухместный",
+        "check_in_date": "14.10.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 42
+    },
+    {
+        "booking_uuid": "cb4290f4-2ebf-47bd-8774-10b9ba40eccb",
+        "guest": "Eldridge",
+        "room_type": "Семейный",
+        "check_in_date": "20.10.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 95
+    },
+    {
+        "booking_uuid": "c73bc772-58c3-4a4c-863d-8f92129b5265",
+        "guest": "Garry",
+        "room_type": "Смежный",
+        "check_in_date": "05.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 40
+    },
+    {
+        "booking_uuid": "7bdf17b9-acf6-45f7-bd64-ad2475d41ac1",
+        "guest": "Krissy",
+        "room_type": "Студия",
+        "check_in_date": "23.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 101
+    },
+    {
+        "booking_uuid": "3bc50ce7-19fe-4246-bdb1-490db2d6537d",
+        "guest": "Chase",
+        "room_type": "Студия",
+        "check_in_date": "17.11.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 53
+    },
+    {
+        "booking_uuid": "90ac1797-089e-430d-b0b9-e95c09416e4f",
+        "guest": "Curt",
+        "room_type": "Апартаменты",
+        "check_in_date": "10.10.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 71
+    },
+    {
+        "booking_uuid": "d1523846-5d71-4ba8-b7e5-cf6a315532e4",
+        "guest": "Gwyn",
+        "room_type": "Двухместный",
+        "check_in_date": "09.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 112
+    },
+    {
+        "booking_uuid": "78b4bb96-11bb-42c3-92c1-d842519f3532",
+        "guest": "Dane",
+        "room_type": "Семейный",
+        "check_in_date": "15.11.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 38
+    },
+    {
+        "booking_uuid": "8fb9281b-f5c4-48ac-bb5a-11b3515a4004",
+        "guest": "Edmund",
+        "room_type": "Смежный",
+        "check_in_date": "12.10.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 34
+    },
+    {
+        "booking_uuid": "ce825450-aa00-4cae-be25-9685c1e4b096",
+        "guest": "Brigid",
+        "room_type": "Студия",
+        "check_in_date": "02.10.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 104
+    },
+    {
+        "booking_uuid": "d922cead-eb4d-4562-8486-cda133c83b31",
+        "guest": "Emerson",
+        "room_type": "Апартаменты",
+        "check_in_date": "27.10.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 63
+    },
+    {
+        "booking_uuid": "f6c6382e-8dd2-402a-b286-c0f1f1ae1e3f",
+        "guest": "Linda",
+        "room_type": "Студия",
+        "check_in_date": "14.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 97
+    },
+    {
+        "booking_uuid": "b6d5c505-f144-4382-b7c3-acb9295a58f6",
+        "guest": "Trudy",
+        "room_type": "Апартаменты",
+        "check_in_date": "16.10.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "b5e16054-88dd-4dfe-b30d-301d89ac0db9",
+        "guest": "Ralph",
+        "room_type": "Студия",
+        "check_in_date": "02.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "canceled",
+        "passengers": 87
+    },
+    {
+        "booking_uuid": "b41acf56-1271-4a77-b70d-7f24e59939ac",
+        "guest": "Margurite",
+        "room_type": "Апартаменты",
+        "check_in_date": "16.11.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 108
+    },
+    {
+        "booking_uuid": "988caa1b-4975-434a-be62-0f53429125b0",
+        "guest": "Wilmer",
+        "room_type": "Одноместный",
+        "check_in_date": "02.10.2026",
+        "nights": 2,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 71
+    },
+    {
+        "booking_uuid": "ad597050-c908-45bd-acb0-71351c868510",
+        "guest": "Milda",
+        "room_type": "Двухместный",
+        "check_in_date": "28.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 50
+    },
+    {
+        "booking_uuid": "784c4c8d-d28e-4452-bac7-32a75ff5b958",
+        "guest": "Dalton",
+        "room_type": "Одноместный",
+        "check_in_date": "21.11.2026",
+        "nights": 1,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 110
+    },
+    {
+        "booking_uuid": "7c376d9a-f184-48dc-aad6-4af9cbc001d9",
+        "guest": "Rodger",
+        "room_type": "Двухместный",
+        "check_in_date": "13.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "3d26f295-d9e1-4503-95f1-06f3ecdd17d4",
+        "guest": "Loren",
+        "room_type": "Двухместный",
+        "check_in_date": "02.10.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 47
+    },
+    {
+        "booking_uuid": "84dd4cfc-11dd-4429-bfc2-6c1fa2160728",
+        "guest": "Patria",
+        "room_type": "Семейный",
+        "check_in_date": "07.10.2026",
+        "nights": 6,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "18eb06dc-95c9-4cf1-b8da-499b761aa29e",
+        "guest": "Geraldo",
+        "room_type": "Смежный",
+        "check_in_date": "10.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 88
+    },
+    {
+        "booking_uuid": "496c6eac-f2b6-40ec-85c8-1565c6fd428b",
+        "guest": "Chauncey",
+        "room_type": "Студия",
+        "check_in_date": "05.11.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 32
+    },
+    {
+        "booking_uuid": "887d6752-7e45-42b6-85b8-76584d07d9de",
+        "guest": "Theressa",
+        "room_type": "Апартаменты",
+        "check_in_date": "09.10.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 108
+    },
+    {
+        "booking_uuid": "0b739cf4-f693-4f7c-b63a-07f2efd385a4",
+        "guest": "Crista",
+        "room_type": "Двухместный",
+        "check_in_date": "06.11.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "canceled",
+        "passengers": 82
+    },
+    {
+        "booking_uuid": "e4102bb0-5133-46e0-a187-11475bd3e39e",
+        "guest": "Bart",
+        "room_type": "Одноместный",
+        "check_in_date": "02.11.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "6b1e40bd-756e-4775-9630-f49953650336",
+        "guest": "Drew",
+        "room_type": "Двухместный",
+        "check_in_date": "16.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 37
+    },
+    {
+        "booking_uuid": "cf091135-8aea-4079-aaf0-5a215955f46e",
+        "guest": "Madge",
+        "room_type": "Одноместный",
+        "check_in_date": "02.10.2026",
+        "nights": 2,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 55
+    },
+    {
+        "booking_uuid": "178ae03c-2b0a-4515-9611-2791be67e571",
+        "guest": "Buddy",
+        "room_type": "Двухместный",
+        "check_in_date": "11.10.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 34
+    },
+    {
+        "booking_uuid": "b321684c-bfe3-4b24-9df8-15191379ea23",
+        "guest": "Angelika",
+        "room_type": "Двухместный",
+        "check_in_date": "14.11.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 76
+    },
+    {
+        "booking_uuid": "abd13929-4ef9-41eb-b6c7-c8eafb845cc0",
+        "guest": "Susan",
+        "room_type": "Двухместный",
+        "check_in_date": "10.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 58
+    },
+    {
+        "booking_uuid": "fcbd434d-c71a-4543-811c-32da2727187f",
+        "guest": "Zella",
+        "room_type": "Семейный",
+        "check_in_date": "12.11.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "5e0d3b00-c7c6-41d2-aff0-bfe79a67f38b",
+        "guest": "Werner",
+        "room_type": "Смежный",
+        "check_in_date": "25.10.2026",
+        "nights": 5,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 117
+    },
+    {
+        "booking_uuid": "9c5525a3-a280-452a-ba6c-f3a4dd018dd2",
+        "guest": "Dick",
+        "room_type": "Одноместный",
+        "check_in_date": "12.11.2026",
+        "nights": 4,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "e4b99223-a8f9-495b-bf8b-4b023eccb875",
+        "guest": "Chad",
+        "room_type": "Двухместный",
+        "check_in_date": "10.11.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "2baeaa38-6b92-41c8-add3-03217f1a47b3",
+        "guest": "Rosette",
+        "room_type": "Семейный",
+        "check_in_date": "13.11.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 60
+    },
+    {
+        "booking_uuid": "09401f6f-5b25-48ba-8807-ec0b1b611989",
+        "guest": "Tonda",
+        "room_type": "Смежный",
+        "check_in_date": "31.10.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 88
+    },
+    {
+        "booking_uuid": "5b632246-caf4-459c-a91f-e0ad25ee3288",
+        "guest": "Myles",
+        "room_type": "Двухместный",
+        "check_in_date": "24.11.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "d6d35322-7c26-4a40-81de-8b7fe6cf5440",
+        "guest": "Myles",
+        "room_type": "Семейный",
+        "check_in_date": "27.10.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 51
+    },
+    {
+        "booking_uuid": "940657a9-c252-47b2-b225-98a90d528737",
+        "guest": "Myles",
+        "room_type": "Смежный",
+        "check_in_date": "27.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 102
+    },
+    {
+        "booking_uuid": "52cba579-66c4-4052-bee7-381052f3d142",
+        "guest": "Patria",
+        "room_type": "Одноместный",
+        "check_in_date": "16.10.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 99
+    },
+    {
+        "booking_uuid": "fc5967d7-ccf0-426e-bebd-c465e7fa183f",
+        "guest": "Geraldo",
+        "room_type": "Двухместный",
+        "check_in_date": "23.11.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 70
+    },
+    {
+        "booking_uuid": "94224362-afb8-4f31-92f0-6a81f6a1a1f6",
+        "guest": "Chauncey",
+        "room_type": "Семейный",
+        "check_in_date": "08.10.2026",
+        "nights": 6,
+        "price_per_night": 4000,
+        "status": "departed",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "0059220b-a4b2-44cf-908e-23f0e3ae70a2",
+        "guest": "Theressa",
+        "room_type": "Смежный",
+        "check_in_date": "13.10.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 31
+    },
+    {
+        "booking_uuid": "7625ec6d-3030-4a91-aafb-68846081cf2c",
+        "guest": "Crista",
+        "room_type": "Одноместный",
+        "check_in_date": "13.10.2026",
+        "nights": 3,
+        "price_per_night": 2000,
+        "status": "canceled",
+        "passengers": 105
+    },
+    {
+        "booking_uuid": "0b6bc70b-e8b1-4403-9613-256b8ae48aac",
+        "guest": "Bart",
+        "room_type": "Двухместный",
+        "check_in_date": "02.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 107
+    },
+    {
+        "booking_uuid": "196cbbd6-00f6-452e-abdc-bfcaa1b58478",
+        "guest": "Drew",
+        "room_type": "Семейный",
+        "check_in_date": "28.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "5fcd8348-329c-4b81-952c-fcc2644acab7",
+        "guest": "Madge",
+        "room_type": "Смежный",
+        "check_in_date": "16.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 106
+    },
+    {
+        "booking_uuid": "66451eac-7c51-41ba-882e-0b061f391385",
+        "guest": "Vilma",
+        "room_type": "Студия",
+        "check_in_date": "30.10.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 81
+    },
+    {
+        "booking_uuid": "bec0189a-b67e-4510-b734-f848f991146e",
+        "guest": "Garry",
+        "room_type": "Апартаменты",
+        "check_in_date": "03.11.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 78
+    },
+    {
+        "booking_uuid": "5f579aed-f4de-45ed-9b5b-5e044e97e756",
+        "guest": "Creola",
+        "room_type": "Смежный",
+        "check_in_date": "07.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 35
+    },
+    {
+        "booking_uuid": "27b96877-309e-4d9d-9037-f1c3ba737ba1",
+        "guest": "Rueben",
+        "room_type": "Студия",
+        "check_in_date": "06.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 51
+    },
+    {
+        "booking_uuid": "62801656-9761-4f11-9d32-36542559fd11",
+        "guest": "Tanja",
+        "room_type": "Апартаменты",
+        "check_in_date": "03.11.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 70
+    },
+    {
+        "booking_uuid": "b90692f7-56fe-4668-9e62-3eaaee5c8410",
+        "guest": "Kiyoko",
+        "room_type": "Одноместный",
+        "check_in_date": "01.11.2026",
+        "nights": 1,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 53
+    },
+    {
+        "booking_uuid": "3b340934-9f8b-4188-8a56-16e31ceb0354",
+        "guest": "Dalton",
+        "room_type": "Двухместный",
+        "check_in_date": "01.10.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 51
+    },
+    {
+        "booking_uuid": "97580768-5894-4949-baf7-28ba28fbe0cf",
+        "guest": "Rodger",
+        "room_type": "Семейный",
+        "check_in_date": "04.11.2026",
+        "nights": 6,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 70
+    },
+    {
+        "booking_uuid": "97461f6e-6861-4be4-8919-707b7c1f7946",
+        "guest": "Loren",
+        "room_type": "Смежный",
+        "check_in_date": "02.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "cc4c32b7-4b3f-46bf-bf6d-23bbc3ad9f55",
+        "guest": "Patria",
+        "room_type": "Студия",
+        "check_in_date": "12.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 93
+    },
+    {
+        "booking_uuid": "63568eb0-11bb-408b-9b71-c8c5291be1b6",
+        "guest": "Geraldo",
+        "room_type": "Двухместный",
+        "check_in_date": "09.11.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 100
+    },
+    {
+        "booking_uuid": "217d5b41-c473-49d9-a45c-7f61bae23a7c",
+        "guest": "Chauncey",
+        "room_type": "Семейный",
+        "check_in_date": "24.10.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "b1147280-5e42-4454-9638-27e85cafe85c",
+        "guest": "Theressa",
+        "room_type": "Смежный",
+        "check_in_date": "14.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 88
+    },
+    {
+        "booking_uuid": "7da486e0-4bdd-40be-a6c1-95e335904a2f",
+        "guest": "Crista",
+        "room_type": "Семейный",
+        "check_in_date": "02.11.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 50
+    },
+    {
+        "booking_uuid": "7b5067c6-86b3-4f1c-8b4c-bd8f9cd89703",
+        "guest": "Bart",
+        "room_type": "Смежный",
+        "check_in_date": "02.10.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 60
+    },
+    {
+        "booking_uuid": "858cd159-b69d-4282-a93c-66bddd6f9227",
+        "guest": "Drew",
+        "room_type": "Семейный",
+        "check_in_date": "18.11.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 75
+    },
+    {
+        "booking_uuid": "766e406b-588d-4076-931b-8db704ad1f7a",
+        "guest": "Madge",
+        "room_type": "Смежный",
+        "check_in_date": "28.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "5cbaee0c-972a-489e-ae39-d79fec7f9a00",
+        "guest": "Buddy",
+        "room_type": "Студия",
+        "check_in_date": "25.10.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 65
+    },
+    {
+        "booking_uuid": "97a7bdb1-1a5d-49f9-8857-cc9d3974fd50",
+        "guest": "Angelika",
+        "room_type": "Двухместный",
+        "check_in_date": "17.11.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 32
+    },
+    {
+        "booking_uuid": "e673c9a3-329d-4029-93f7-61158b2d7d2e",
+        "guest": "Susan",
+        "room_type": "Семейный",
+        "check_in_date": "29.10.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "departed",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "16bed427-50db-4f49-b667-d21f69dc7db7",
+        "guest": "Zella",
+        "room_type": "Смежный",
+        "check_in_date": "22.11.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 75
+    },
+    {
+        "booking_uuid": "e7d6b0cf-3e28-4abb-80cd-923903d557b2",
+        "guest": "Wilmer",
+        "room_type": "Одноместный",
+        "check_in_date": "27.11.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 86
+    },
+    {
+        "booking_uuid": "cb370231-8a70-42e8-8719-d96bba0c39e0",
+        "guest": "Vilma",
+        "room_type": "Двухместный",
+        "check_in_date": "21.11.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 76
+    },
+    {
+        "booking_uuid": "7197df24-262d-4121-b99b-72ea5abca7ef",
+        "guest": "Patria",
+        "room_type": "Семейный",
+        "check_in_date": "30.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 69
+    },
+    {
+        "booking_uuid": "39341c39-b6fa-491a-9812-8466010ceec4",
+        "guest": "Laci",
+        "room_type": "Смежный",
+        "check_in_date": "21.11.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 40
+    },
+    {
+        "booking_uuid": "fa209b2a-b98a-4a20-8fdd-5a498f3fc046",
+        "guest": "Freddie",
+        "room_type": "Двухместный",
+        "check_in_date": "20.11.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 86
+    },
+    {
+        "booking_uuid": "aee670cb-3af9-472b-8a0c-f0a07843cfb9",
+        "guest": "Garry",
+        "room_type": "Семейный",
+        "check_in_date": "17.10.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 61
+    },
+    {
+        "booking_uuid": "c0ad0783-b293-4e49-8526-b1d753afe574",
+        "guest": "Wilmer",
+        "room_type": "Апартаменты",
+        "check_in_date": "23.11.2026",
+        "nights": 7,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "05056530-338d-48d9-96d7-c0c9b829aeb7",
+        "guest": "Vilma",
+        "room_type": "Одноместный",
+        "check_in_date": "31.10.2026",
+        "nights": 5,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 58
+    },
+    {
+        "booking_uuid": "8b938d64-ce3f-409a-8f7a-d379064e78b4",
+        "guest": "Patria",
+        "room_type": "Двухместный",
+        "check_in_date": "04.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 83
+    },
+    {
+        "booking_uuid": "d749599a-36a6-414e-bb95-5a3db5742ede",
+        "guest": "Laci",
+        "room_type": "Семейный",
+        "check_in_date": "05.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 90
+    },
+    {
+        "booking_uuid": "728fd958-e89d-4846-992f-d081660ad8d7",
+        "guest": "Freddie",
+        "room_type": "Одноместный",
+        "check_in_date": "06.10.2026",
+        "nights": 7,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 52
+    },
+    {
+        "booking_uuid": "c543858f-28e3-4e9a-b0a6-f5188a9d291a",
+        "guest": "Garry",
+        "room_type": "Двухместный",
+        "check_in_date": "31.10.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 106
+    },
+    {
+        "booking_uuid": "666b8369-c167-4588-94f5-074f870fc995",
+        "guest": "Aiko",
+        "room_type": "Семейный",
+        "check_in_date": "03.11.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 67
+    },
+    {
+        "booking_uuid": "0b1c2518-5645-4a28-af53-fa8ad0ba9838",
+        "guest": "Shirley",
+        "room_type": "Смежный",
+        "check_in_date": "13.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 83
+    },
+    {
+        "booking_uuid": "dd6afcb6-fdd1-4bf8-a736-2e4681237297",
+        "guest": "Bud",
+        "room_type": "Смежный",
+        "check_in_date": "09.10.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 52
+    },
+    {
+        "booking_uuid": "c9b229a4-e147-4dbf-8369-422df01bcd6d",
+        "guest": "Creola",
+        "room_type": "Студия",
+        "check_in_date": "08.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 92
+    },
+    {
+        "booking_uuid": "da26545e-685b-4440-87a8-73069deb5f74",
+        "guest": "Dane",
+        "room_type": "Апартаменты",
+        "check_in_date": "05.10.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 61
+    },
+    {
+        "booking_uuid": "a6380d36-0a14-4de3-b044-b009511f8620",
+        "guest": "Edmund",
+        "room_type": "Семейный",
+        "check_in_date": "27.11.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 98
+    },
+    {
+        "booking_uuid": "58ce36dd-f424-4636-9277-f812b4d8da9b",
+        "guest": "Brigid",
+        "room_type": "Одноместный",
+        "check_in_date": "10.10.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 52
+    },
+    {
+        "booking_uuid": "84917aa2-7af2-49af-a10c-e8fd0c43f948",
+        "guest": "Emerson",
+        "room_type": "Двухместный",
+        "check_in_date": "12.11.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 118
+    },
+    {
+        "booking_uuid": "9e5c1e42-7706-4b72-9bf2-850b4ab8503f",
+        "guest": "Linda",
+        "room_type": "Семейный",
+        "check_in_date": "03.10.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 73
+    },
+    {
+        "booking_uuid": "d036dc70-2c3d-4caa-8d80-c75a49ce6e9c",
+        "guest": "Trudy",
+        "room_type": "Двухместный",
+        "check_in_date": "07.11.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "5761d560-9e60-4070-a75b-f677aac66a51",
+        "guest": "Rosette",
+        "room_type": "Семейный",
+        "check_in_date": "21.11.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 80
+    },
+    {
+        "booking_uuid": "2e4a8699-2836-4c4a-967e-52b2f006034c",
+        "guest": "Tonda",
+        "room_type": "Смежный",
+        "check_in_date": "25.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "28d925f0-b8d7-40c8-a21a-95a18414eff5",
+        "guest": "Myles",
+        "room_type": "Студия",
+        "check_in_date": "07.10.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 70
+    },
+    {
+        "booking_uuid": "873a9074-5e4f-412c-9310-3f00b2d9777a",
+        "guest": "Patria",
+        "room_type": "Семейный",
+        "check_in_date": "27.10.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "departed",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "52567923-a317-4ef6-b797-607f4a20fd82",
+        "guest": "Laci",
+        "room_type": "Смежный",
+        "check_in_date": "23.11.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 33
+    },
+    {
+        "booking_uuid": "8e2c09ab-ce4d-48a9-a229-aef5716c1bf7",
+        "guest": "Freddie",
+        "room_type": "Студия",
+        "check_in_date": "10.11.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "canceled",
+        "passengers": 41
+    },
+    {
+        "booking_uuid": "c9c70991-b5c9-4903-b24a-e5730f20bae2",
+        "guest": "Garry",
+        "room_type": "Апартаменты",
+        "check_in_date": "09.10.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 72
+    },
+    {
+        "booking_uuid": "f7ec79e2-6743-4aa1-9e7a-a2399c6d7fce",
+        "guest": "Chase",
+        "room_type": "Одноместный",
+        "check_in_date": "05.11.2026",
+        "nights": 6,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 35
+    },
+    {
+        "booking_uuid": "05efcb5e-6ed1-4097-94ee-07c0f370e9b8",
+        "guest": "Curt",
+        "room_type": "Двухместный",
+        "check_in_date": "18.10.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "326ac66f-0f8d-4276-8c5e-a81e68f89ff8",
+        "guest": "Gwyn",
+        "room_type": "Семейный",
+        "check_in_date": "06.11.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 98
+    },
+    {
+        "booking_uuid": "2d63f611-296c-411e-a02d-5f635563eb60",
+        "guest": "Dane",
+        "room_type": "Смежный",
+        "check_in_date": "21.11.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 109
+    },
+    {
+        "booking_uuid": "2bfa6f47-bd7d-4840-9df2-a462dbe6404d",
+        "guest": "Edmund",
+        "room_type": "Студия",
+        "check_in_date": "28.11.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 76
+    },
+    {
+        "booking_uuid": "488146e7-324b-4d89-aac5-a381307f7c06",
+        "guest": "Brigid",
+        "room_type": "Апартаменты",
+        "check_in_date": "28.10.2026",
+        "nights": 5,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 117
+    },
+    {
+        "booking_uuid": "aa6caee5-db64-48d3-b9a5-1794c3d2e609",
+        "guest": "Emerson",
+        "room_type": "Студия",
+        "check_in_date": "22.11.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 47
+    },
+    {
+        "booking_uuid": "6d6448d7-e00d-4d88-a028-9bef61f7e0c0",
+        "guest": "Linda",
+        "room_type": "Семейный",
+        "check_in_date": "10.10.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 37
+    },
+    {
+        "booking_uuid": "cb8b5736-769b-42bb-81d8-dadd4b0c3d0a",
+        "guest": "Trudy",
+        "room_type": "Одноместный",
+        "check_in_date": "16.11.2026",
+        "nights": 5,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 97
+    },
+    {
+        "booking_uuid": "72ab90b5-1451-4120-bb48-5cce41ec0b3a",
+        "guest": "Rosette",
+        "room_type": "Двухместный",
+        "check_in_date": "30.11.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 82
+    },
+    {
+        "booking_uuid": "6b2df0c7-4c21-47c4-9807-16f78d71ba1d",
+        "guest": "Tonda",
+        "room_type": "Семейный",
+        "check_in_date": "05.11.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "cbeaf7e0-814f-48a8-8776-0633ab9b4ae2",
+        "guest": "Myles",
+        "room_type": "Смежный",
+        "check_in_date": "19.11.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 73
+    },
+    {
+        "booking_uuid": "c84f8b6d-01d2-49ec-bdaf-3014264b4b58",
+        "guest": "Patria",
+        "room_type": "Студия",
+        "check_in_date": "27.10.2026",
+        "nights": 4,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "3f1572a2-3f26-431b-a257-13d776d73fc3",
+        "guest": "Laci",
+        "room_type": "Апартаменты",
+        "check_in_date": "21.10.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 112
+    },
+    {
+        "booking_uuid": "dce49545-3959-4a32-a224-8f937740089d",
+        "guest": "Freddie",
+        "room_type": "Семейный",
+        "check_in_date": "06.11.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 50
+    },
+    {
+        "booking_uuid": "473902fa-0d13-47d9-a843-f9d64eb206e7",
+        "guest": "Garry",
+        "room_type": "Смежный",
+        "check_in_date": "24.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 91
+    },
+    {
+        "booking_uuid": "10c6a1b3-fa09-47bc-b48f-9e0bbee94565",
+        "guest": "Geraldo",
+        "room_type": "Студия",
+        "check_in_date": "17.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 74
+    },
+    {
+        "booking_uuid": "e22d9fe3-ed87-478b-a02f-89af44f94a39",
+        "guest": "Chauncey",
+        "room_type": "Апартаменты",
+        "check_in_date": "22.10.2026",
+        "nights": 3,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 112
+    },
+    {
+        "booking_uuid": "cd21c50b-30ee-40e4-9a9f-82e4357dada4",
+        "guest": "Theressa",
+        "room_type": "Смежный",
+        "check_in_date": "16.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 49
+    },
+    {
+        "booking_uuid": "0bfa6309-cb8e-42be-9347-06681dbc01d0",
+        "guest": "Crista",
+        "room_type": "Студия",
+        "check_in_date": "03.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "bcc8b785-749d-4cd6-97d0-dd9f4ac15b8c",
+        "guest": "Bart",
+        "room_type": "Студия",
+        "check_in_date": "08.11.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 97
+    },
+    {
+        "booking_uuid": "68519bf8-d084-4b86-a9d1-ed942b8a6749",
+        "guest": "Drew",
+        "room_type": "Студия",
+        "check_in_date": "04.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 95
+    },
+    {
+        "booking_uuid": "09a123d2-15e6-4a21-a628-567fd186c014",
+        "guest": "Madge",
+        "room_type": "Двухместный",
+        "check_in_date": "15.10.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 75
+    },
+    {
+        "booking_uuid": "1a516141-122d-42bb-98ed-11d85f573d0e",
+        "guest": "Buddy",
+        "room_type": "Семейный",
+        "check_in_date": "03.11.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 100
+    },
+    {
+        "booking_uuid": "408e1b03-035d-4f69-b549-7a0949dfe04d",
+        "guest": "Angelika",
+        "room_type": "Смежный",
+        "check_in_date": "27.11.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 118
+    },
+    {
+        "booking_uuid": "aca2d671-a045-4899-9285-afb1656b5073",
+        "guest": "Susan",
+        "room_type": "Двухместный",
+        "check_in_date": "23.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 112
+    },
+    {
+        "booking_uuid": "f59f3bef-4641-48eb-9a5f-5ac4088ffa1c",
+        "guest": "Zella",
+        "room_type": "Семейный",
+        "check_in_date": "11.10.2026",
+        "nights": 5,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "f38d3260-6e00-48a6-87b6-63534c051557",
+        "guest": "Werner",
+        "room_type": "Смежный",
+        "check_in_date": "06.11.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 36
+    },
+    {
+        "booking_uuid": "13e70d25-c885-49df-9680-8f09a68f9d6a",
+        "guest": "Dick",
+        "room_type": "Студия",
+        "check_in_date": "09.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "37ac5b22-6f22-407a-a8cf-cfb2873f72c3",
+        "guest": "Chad",
+        "room_type": "Смежный",
+        "check_in_date": "09.10.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 84
+    },
+    {
+        "booking_uuid": "60c4ebd4-aea4-4630-8979-38444405b467",
+        "guest": "Rosette",
+        "room_type": "Студия",
+        "check_in_date": "09.11.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 90
+    },
+    {
+        "booking_uuid": "e8e53888-9863-4bd6-a2f0-5a8f13b8976e",
+        "guest": "Tonda",
+        "room_type": "Апартаменты",
+        "check_in_date": "28.11.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 57
+    },
+    {
+        "booking_uuid": "2e89b135-0f2c-473c-8747-2fef1024fe15",
+        "guest": "Myles",
+        "room_type": "Двухместный",
+        "check_in_date": "16.10.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "canceled",
+        "passengers": 75
+    },
+    {
+        "booking_uuid": "d668a2c8-25f7-43e9-9de0-28f75dd50d98",
+        "guest": "Loren",
+        "room_type": "Семейный",
+        "check_in_date": "17.10.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 51
+    },
+    {
+        "booking_uuid": "53ae9317-5f85-4f20-8916-fa1a5f0ee5d5",
+        "guest": "Patria",
+        "room_type": "Смежный",
+        "check_in_date": "04.10.2026",
+        "nights": 6,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 83
+    },
+    {
+        "booking_uuid": "a3ab2ac2-4d63-40b3-8b4f-d60f836759b3",
+        "guest": "Geraldo",
+        "room_type": "Одноместный",
+        "check_in_date": "02.10.2026",
+        "nights": 4,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "f3dd74ee-4ee0-4a07-91f3-640360740d71",
+        "guest": "Chauncey",
+        "room_type": "Двухместный",
+        "check_in_date": "11.11.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "canceled",
+        "passengers": 46
+    },
+    {
+        "booking_uuid": "840f3457-4892-4729-9c64-7e880b20e2cf",
+        "guest": "Theressa",
+        "room_type": "Семейный",
+        "check_in_date": "04.10.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 68
+    },
+    {
+        "booking_uuid": "ae392fcf-7225-45a0-a2f1-55299bd95857",
+        "guest": "Crista",
+        "room_type": "Смежный",
+        "check_in_date": "17.11.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "a7143e1d-bbfd-4b7b-93ec-0e4d60df8153",
+        "guest": "Bart",
+        "room_type": "Студия",
+        "check_in_date": "12.11.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 88
+    },
+    {
+        "booking_uuid": "c8d4a902-c53e-4ed5-af20-8fcfd9944e59",
+        "guest": "Drew",
+        "room_type": "Апартаменты",
+        "check_in_date": "04.11.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "8ea0f7b3-c535-45dc-b9ff-3e6de2786eca",
+        "guest": "Madge",
+        "room_type": "Двухместный",
+        "check_in_date": "01.10.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 52
+    },
+    {
+        "booking_uuid": "801a3364-0248-4900-b96d-f3ee604985be",
+        "guest": "Theressa",
+        "room_type": "Двухместный",
+        "check_in_date": "25.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 59
+    },
+    {
+        "booking_uuid": "df6f0a1c-62cc-42ce-8e9b-3dbaa4d95a37",
+        "guest": "Crista",
+        "room_type": "Одноместный",
+        "check_in_date": "21.11.2026",
+        "nights": 3,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 38
+    },
+    {
+        "booking_uuid": "b9a7a6b2-8113-47d0-bd8b-a31281a4f948",
+        "guest": "Bart",
+        "room_type": "Двухместный",
+        "check_in_date": "25.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 111
+    },
+    {
+        "booking_uuid": "9d24911f-4ef2-479c-b5bd-03a992571204",
+        "guest": "Drew",
+        "room_type": "Семейный",
+        "check_in_date": "29.10.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "departed",
+        "passengers": 59
+    },
+    {
+        "booking_uuid": "d1730831-e5ed-4be1-86c8-7e6f54f393aa",
+        "guest": "Madge",
+        "room_type": "Смежный",
+        "check_in_date": "20.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "de45895f-962e-4ad1-987f-07de8e9cdacc",
+        "guest": "Garry",
+        "room_type": "Студия",
+        "check_in_date": "19.11.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "canceled",
+        "passengers": 73
+    },
+    {
+        "booking_uuid": "8c483d7f-e303-44f9-9be4-116e918345c7",
+        "guest": "Rosette",
+        "room_type": "Апартаменты",
+        "check_in_date": "22.10.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 89
+    },
+    {
+        "booking_uuid": "c384dad4-d839-4268-9e5c-0a7bf322eb92",
+        "guest": "Tonda",
+        "room_type": "Двухместный",
+        "check_in_date": "20.11.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 83
+    },
+    {
+        "booking_uuid": "931d906d-239a-4106-9b63-bbfacb0b4d03",
+        "guest": "Myles",
+        "room_type": "Двухместный",
+        "check_in_date": "04.11.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 109
+    },
+    {
+        "booking_uuid": "7f17b1d6-a8eb-4627-82ab-5fe63119d9d2",
+        "guest": "Patria",
+        "room_type": "Одноместный",
+        "check_in_date": "28.10.2026",
+        "nights": 4,
+        "price_per_night": 2000,
+        "status": "departed",
+        "passengers": 87
+    },
+    {
+        "booking_uuid": "c8afe372-27de-44ed-aeae-ff5aa375c032",
+        "guest": "Laci",
+        "room_type": "Двухместный",
+        "check_in_date": "16.10.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 45
+    },
+    {
+        "booking_uuid": "3cb431fd-993c-4248-859c-4044b234619a",
+        "guest": "Freddie",
+        "room_type": "Двухместный",
+        "check_in_date": "02.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "canceled",
+        "passengers": 49
+    },
+    {
+        "booking_uuid": "5b6540d2-5210-4529-81a9-375270c834bc",
+        "guest": "Garry",
+        "room_type": "Двухместный",
+        "check_in_date": "12.11.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "f1de969d-e4a7-48c2-9e27-2f3389a620bb",
+        "guest": "Geraldo",
+        "room_type": "Семейный",
+        "check_in_date": "29.11.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 98
+    },
+    {
+        "booking_uuid": "f0a7574c-2e90-4904-962e-a11e64f9315d",
+        "guest": "Chauncey",
+        "room_type": "Смежный",
+        "check_in_date": "27.11.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 65
+    },
+    {
+        "booking_uuid": "b83aed94-c88f-4120-bc56-869ddab95348",
+        "guest": "Theressa",
+        "room_type": "Двухместный",
+        "check_in_date": "06.10.2026",
+        "nights": 3,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 87
+    },
+    {
+        "booking_uuid": "ad9e6c8e-1508-4e4d-aed0-f34b930f4fb4",
+        "guest": "Crista",
+        "room_type": "Одноместный",
+        "check_in_date": "15.10.2026",
+        "nights": 7,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 68
+    },
+    {
+        "booking_uuid": "828aae37-ccac-47db-8e69-e76e4bc6d90d",
+        "guest": "Bart",
+        "room_type": "Двухместный",
+        "check_in_date": "10.11.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 89
+    },
+    {
+        "booking_uuid": "dbd4a238-357c-4158-8cc6-0060dc66dbe7",
+        "guest": "Drew",
+        "room_type": "Семейный",
+        "check_in_date": "12.11.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 109
+    },
+    {
+        "booking_uuid": "fbc73fc8-80f0-4876-a7fd-f666605b6e46",
+        "guest": "Madge",
+        "room_type": "Смежный",
+        "check_in_date": "14.10.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 33
+    },
+    {
+        "booking_uuid": "3e3b34e2-9df9-4043-8a24-24a0c67f6b49",
+        "guest": "Buddy",
+        "room_type": "Студия",
+        "check_in_date": "14.10.2026",
+        "nights": 1,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 86
+    },
+    {
+        "booking_uuid": "bd9e5255-1b53-4da8-9536-dc0e353e2e40",
+        "guest": "Angelika",
+        "room_type": "Апартаменты",
+        "check_in_date": "22.11.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 73
+    },
+    {
+        "booking_uuid": "211b4063-4c36-44c5-a1d8-e8f48af971cb",
+        "guest": "Susan",
+        "room_type": "Двухместный",
+        "check_in_date": "31.10.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 57
+    },
+    {
+        "booking_uuid": "1bdec616-7be6-4a82-8e18-29b3c3d3d189",
+        "guest": "Zella",
+        "room_type": "Двухместный",
+        "check_in_date": "14.11.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 35
+    },
+    {
+        "booking_uuid": "1478db90-9de6-4a38-b327-d41c606423b7",
+        "guest": "Werner",
+        "room_type": "Смежный",
+        "check_in_date": "22.11.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 33
+    },
+    {
+        "booking_uuid": "bb3297ff-61cf-4c09-89dd-09ddd30d071d",
+        "guest": "Dick",
+        "room_type": "Студия",
+        "check_in_date": "28.10.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 34
+    },
+    {
+        "booking_uuid": "10cdce0c-65eb-4c22-9c47-7e097cad8eba",
+        "guest": "Chad",
+        "room_type": "Апартаменты",
+        "check_in_date": "24.11.2026",
+        "nights": 1,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 74
+    },
+    {
+        "booking_uuid": "1b8aaac4-2fd1-441f-a09f-b02b43f6f5b2",
+        "guest": "Rosette",
+        "room_type": "Двухместный",
+        "check_in_date": "09.10.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "e911ba8b-43b2-46a7-bfc6-1ae2f567d379",
+        "guest": "Tonda",
+        "room_type": "Семейный",
+        "check_in_date": "01.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 83
+    },
+    {
+        "booking_uuid": "34e9a2bc-fba2-453a-b933-37b8bb079cae",
+        "guest": "Myles",
+        "room_type": "Смежный",
+        "check_in_date": "07.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 55
+    },
+    {
+        "booking_uuid": "7d6a49d5-7f66-403e-9d49-79ff1c8688d3",
+        "guest": "Kiyoko",
+        "room_type": "Семейный",
+        "check_in_date": "08.10.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 41
+    },
+    {
+        "booking_uuid": "07e35687-6785-4c8a-ad44-6d507ceeb6f2",
+        "guest": "Javier",
+        "room_type": "Смежный",
+        "check_in_date": "26.11.2026",
+        "nights": 2,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "c1be22da-6bd7-401b-8b34-a33e4ff34a13",
+        "guest": "Issac",
+        "room_type": "Студия",
+        "check_in_date": "13.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 101
+    },
+    {
+        "booking_uuid": "ed18a13a-d0a0-4795-97ae-2139b593952d",
+        "guest": "Maragret",
+        "room_type": "Апартаменты",
+        "check_in_date": "11.11.2026",
+        "nights": 3,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 61
+    },
+    {
+        "booking_uuid": "5c988d0e-68c5-4471-ba5f-3ee600903007",
+        "guest": "Sarina",
+        "room_type": "Смежный",
+        "check_in_date": "16.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 97
+    },
+    {
+        "booking_uuid": "c67e9c28-ce4a-4854-98de-e0e1e7b51316",
+        "guest": "Cecil",
+        "room_type": "Студия",
+        "check_in_date": "02.11.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 101
+    },
+    {
+        "booking_uuid": "7e7a9631-182c-4e51-93d8-5972f827aafb",
+        "guest": "Scotty",
+        "room_type": "Апартаменты",
+        "check_in_date": "29.11.2026",
+        "nights": 4,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "93b3262c-b27c-41a5-94ea-14cea11f5669",
+        "guest": "Kanisha",
+        "room_type": "Двухместный",
+        "check_in_date": "21.10.2026",
+        "nights": 3,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 92
+    },
+    {
+        "booking_uuid": "00fe37e3-7e91-4317-828e-99efbc61be68",
+        "guest": "Fransisca",
+        "room_type": "Одноместный",
+        "check_in_date": "19.10.2026",
+        "nights": 7,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 55
+    },
+    {
+        "booking_uuid": "c337fd3e-10c5-4c27-964f-85174871ec27",
+        "guest": "Tamika",
+        "room_type": "Двухместный",
+        "check_in_date": "17.10.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 39
+    },
+    {
+        "booking_uuid": "25a53c67-aff2-4af3-856e-e5552aa058b0",
+        "guest": "Johnie",
+        "room_type": "Семейный",
+        "check_in_date": "03.10.2026",
+        "nights": 2,
+        "price_per_night": 4000,
+        "status": "departed",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "06663fd5-8cb6-4532-99a5-36806f1029db",
+        "guest": "Candis",
+        "room_type": "Смежный",
+        "check_in_date": "06.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 49
+    },
+    {
+        "booking_uuid": "5fd0faaf-74b3-48f6-a1d4-a9dce1779a71",
+        "guest": "Drew",
+        "room_type": "Студия",
+        "check_in_date": "05.11.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "canceled",
+        "passengers": 68
+    },
+    {
+        "booking_uuid": "532ccbe1-4109-44ad-bbc4-64d769e20ef3",
+        "guest": "Rosette",
+        "room_type": "Апартаменты",
+        "check_in_date": "29.11.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 72
+    },
+    {
+        "booking_uuid": "593f0f7e-3f63-4e58-815e-5484e7a6c4a9",
+        "guest": "Tonda",
+        "room_type": "Одноместный",
+        "check_in_date": "29.11.2026",
+        "nights": 1,
+        "price_per_night": 2000,
+        "status": "departed",
+        "passengers": 70
+    },
+    {
+        "booking_uuid": "079b706f-0e25-4cd1-9716-657bec9a9272",
+        "guest": "Myles",
+        "room_type": "Двухместный",
+        "check_in_date": "05.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 59
+    },
+    {
+        "booking_uuid": "20e64e84-6c62-4ac5-b0fa-8af9a3a90744",
+        "guest": "Patria",
+        "room_type": "Одноместный",
+        "check_in_date": "31.10.2026",
+        "nights": 7,
+        "price_per_night": 2000,
+        "status": "canceled",
+        "passengers": 113
+    },
+    {
+        "booking_uuid": "144fa9cc-ac70-4be8-855c-d11e53ac719a",
+        "guest": "Laci",
+        "room_type": "Двухместный",
+        "check_in_date": "16.10.2026",
+        "nights": 1,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "7200f68c-bc82-45aa-b4cc-7eb42da8e517",
+        "guest": "Freddie",
+        "room_type": "Семейный",
+        "check_in_date": "15.10.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 110
+    },
+    {
+        "booking_uuid": "7b2078ab-3d67-44ab-a50b-e82cfe7e5704",
+        "guest": "Garry",
+        "room_type": "Смежный",
+        "check_in_date": "05.10.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 85
+    },
+    {
+        "booking_uuid": "bfa31687-7197-48b7-a077-1a67fddd0107",
+        "guest": "Werner",
+        "room_type": "Студия",
+        "check_in_date": "01.10.2026",
+        "nights": 7,
+        "price_per_night": 3500,
+        "status": "arrived",
+        "passengers": 67
+    },
+    {
+        "booking_uuid": "8b459f78-86b3-4884-9193-3097760ec6e3",
+        "guest": "Dick",
+        "room_type": "Апартаменты",
+        "check_in_date": "18.10.2026",
+        "nights": 3,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 43
+    },
+    {
+        "booking_uuid": "364f6965-5cfa-4e05-a923-af771ce1b749",
+        "guest": "Chad",
+        "room_type": "Двухместный",
+        "check_in_date": "14.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "8af7a9fa-19df-4a3e-8109-1424aefdf5b6",
+        "guest": "Rodger",
+        "room_type": "Двухместный",
+        "check_in_date": "25.11.2026",
+        "nights": 3,
+        "price_per_night": 3000,
+        "status": "canceled",
+        "passengers": 52
+    },
+    {
+        "booking_uuid": "47049bf4-0446-4173-acec-2bf4029238bc",
+        "guest": "Loren",
+        "room_type": "Семейный",
+        "check_in_date": "05.11.2026",
+        "nights": 3,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 79
+    },
+    {
+        "booking_uuid": "cba50772-3dc5-4903-91df-e8158543b81b",
+        "guest": "Patria",
+        "room_type": "Смежный",
+        "check_in_date": "04.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 120
+    },
+    {
+        "booking_uuid": "b08bcaed-6c69-474f-b7a0-b6fc0c2b77b7",
+        "guest": "Geraldo",
+        "room_type": "Двухместный",
+        "check_in_date": "27.10.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 99
+    },
+    {
+        "booking_uuid": "3cc4b249-06ee-4be0-b0e9-3cdb42e1f340",
+        "guest": "Chauncey",
+        "room_type": "Одноместный",
+        "check_in_date": "27.11.2026",
+        "nights": 7,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 84
+    },
+    {
+        "booking_uuid": "a39db5be-c34c-45df-a3b9-4272f3a65028",
+        "guest": "Theressa",
+        "room_type": "Двухместный",
+        "check_in_date": "29.11.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 45
+    },
+    {
+        "booking_uuid": "d5a21583-c9df-4ae6-abd9-9a6e380d1f14",
+        "guest": "Crista",
+        "room_type": "Семейный",
+        "check_in_date": "20.10.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 75
+    },
+    {
+        "booking_uuid": "1cbb42c4-7ea1-407f-a020-77c09d4598b6",
+        "guest": "Bart",
+        "room_type": "Смежный",
+        "check_in_date": "17.11.2026",
+        "nights": 5,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 117
+    },
+    {
+        "booking_uuid": "f346b9ec-d956-4f0f-88cc-8a150d8f43dc",
+        "guest": "Drew",
+        "room_type": "Студия",
+        "check_in_date": "01.11.2026",
+        "nights": 6,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 74
+    },
+    {
+        "booking_uuid": "5a6e92fd-ca7b-4d51-87b8-89c362b53d4a",
+        "guest": "Madge",
+        "room_type": "Апартаменты",
+        "check_in_date": "03.10.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "canceled",
+        "passengers": 66
+    },
+    {
+        "booking_uuid": "58d0a3b0-0788-423b-9b64-7561469e3db2",
+        "guest": "Buddy",
+        "room_type": "Одноместный",
+        "check_in_date": "18.10.2026",
+        "nights": 1,
+        "price_per_night": 2000,
+        "status": "confirmed",
+        "passengers": 54
+    },
+    {
+        "booking_uuid": "3969c45d-8fb4-4b06-9c73-8a77b7da71ad",
+        "guest": "Angelika",
+        "room_type": "Двухместный",
+        "check_in_date": "25.10.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 104
+    },
+    {
+        "booking_uuid": "cb610413-00b0-49d7-8848-0e9d797080fd",
+        "guest": "Susan",
+        "room_type": "Двухместный",
+        "check_in_date": "29.11.2026",
+        "nights": 4,
+        "price_per_night": 3000,
+        "status": "arrived",
+        "passengers": 65
+    },
+    {
+        "booking_uuid": "8f5b6a25-ef4c-446f-8703-34edbf3198f6",
+        "guest": "Zella",
+        "room_type": "Одноместный",
+        "check_in_date": "19.10.2026",
+        "nights": 5,
+        "price_per_night": 2000,
+        "status": "departed",
+        "passengers": 37
+    },
+    {
+        "booking_uuid": "ea309a9a-0f57-47f3-a6ba-23da80c1762f",
+        "guest": "Werner",
+        "room_type": "Двухместный",
+        "check_in_date": "08.11.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 42
+    },
+    {
+        "booking_uuid": "c7fbfa13-3462-448c-ae54-67432c7ab255",
+        "guest": "Dick",
+        "room_type": "Семейный",
+        "check_in_date": "01.11.2026",
+        "nights": 6,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 49
+    },
+    {
+        "booking_uuid": "28211096-2157-4fd0-9c9f-931d6c9c9bcc",
+        "guest": "Chad",
+        "room_type": "Смежный",
+        "check_in_date": "10.10.2026",
+        "nights": 4,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 56
+    },
+    {
+        "booking_uuid": "ce20c757-7888-4973-ab7d-80ac3d06e630",
+        "guest": "Rosette",
+        "room_type": "Студия",
+        "check_in_date": "13.10.2026",
+        "nights": 5,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 117
+    },
+    {
+        "booking_uuid": "e41caecb-d348-44fd-af65-b8c2ae74c6da",
+        "guest": "Tonda",
+        "room_type": "Апартаменты",
+        "check_in_date": "26.10.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 109
+    },
+    {
+        "booking_uuid": "cea1249a-6a4e-41f5-8a25-a4ddb424e316",
+        "guest": "Myles",
+        "room_type": "Двухместный",
+        "check_in_date": "10.10.2026",
+        "nights": 3,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 81
+    },
+    {
+        "booking_uuid": "f2eee543-4bba-432b-b27d-380c9a4b9ec0",
+        "guest": "Patria",
+        "room_type": "Семейный",
+        "check_in_date": "19.10.2026",
+        "nights": 7,
+        "price_per_night": 4000,
+        "status": "confirmed",
+        "passengers": 91
+    },
+    {
+        "booking_uuid": "338ea19b-3c0d-4524-aaa4-c65b40ad92fb",
+        "guest": "Laci",
+        "room_type": "Смежный",
+        "check_in_date": "18.10.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "canceled",
+        "passengers": 34
+    },
+    {
+        "booking_uuid": "7b64e500-3066-4cc1-8302-085c261db71c",
+        "guest": "Freddie",
+        "room_type": "Студия",
+        "check_in_date": "01.11.2026",
+        "nights": 4,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 118
+    },
+    {
+        "booking_uuid": "d56e3ce0-3da9-4ae3-9442-c26165d6e37f",
+        "guest": "Garry",
+        "room_type": "Апартаменты",
+        "check_in_date": "09.11.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "arrived",
+        "passengers": 63
+    },
+    {
+        "booking_uuid": "8c358fdd-ab85-4bed-a879-3bbb9aa039c5",
+        "guest": "Aiko",
+        "room_type": "Двухместный",
+        "check_in_date": "16.10.2026",
+        "nights": 2,
+        "price_per_night": 3000,
+        "status": "departed",
+        "passengers": 55
+    },
+    {
+        "booking_uuid": "e802d934-bf88-4a75-b827-f1dbe220860c",
+        "guest": "Shirley",
+        "room_type": "Семейный",
+        "check_in_date": "29.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 48
+    },
+    {
+        "booking_uuid": "beec52af-2ac0-46f1-b8d0-be1cd13adc81",
+        "guest": "Bud",
+        "room_type": "Смежный",
+        "check_in_date": "13.11.2026",
+        "nights": 5,
+        "price_per_night": 4500,
+        "status": "departed",
+        "passengers": 87
+    },
+    {
+        "booking_uuid": "50e5fc7a-e694-43f9-af9d-b63a798bd3e6",
+        "guest": "Creola",
+        "room_type": "Смежный",
+        "check_in_date": "28.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 81
+    },
+    {
+        "booking_uuid": "344b8c9f-302d-4a98-b51f-ad9e20638bd4",
+        "guest": "Garry",
+        "room_type": "Студия",
+        "check_in_date": "24.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "canceled",
+        "passengers": 64
+    },
+    {
+        "booking_uuid": "39df4b81-cb88-4d6c-8462-7a60a3154dcb",
+        "guest": "Creola",
+        "room_type": "Апартаменты",
+        "check_in_date": "17.10.2026",
+        "nights": 6,
+        "price_per_night": 5000,
+        "status": "departed",
+        "passengers": 69
+    },
+    {
+        "booking_uuid": "ba9c0f3b-4e46-46da-831f-0f0bfeddf32b",
+        "guest": "Rueben",
+        "room_type": "Двухместный",
+        "check_in_date": "29.10.2026",
+        "nights": 6,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 78
+    },
+    {
+        "booking_uuid": "e6634253-016b-41b2-a7d7-53fe7e8f7692",
+        "guest": "Tanja",
+        "room_type": "Одноместный",
+        "check_in_date": "13.10.2026",
+        "nights": 1,
+        "price_per_night": 2000,
+        "status": "canceled",
+        "passengers": 61
+    },
+    {
+        "booking_uuid": "73d3c951-3428-4ef4-82b5-061792a32e52",
+        "guest": "Kiyoko",
+        "room_type": "Двухместный",
+        "check_in_date": "04.10.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 42
+    },
+    {
+        "booking_uuid": "4141e034-48dd-47eb-8a5c-2cf1b0b89918",
+        "guest": "Garry",
+        "room_type": "Одноместный",
+        "check_in_date": "02.10.2026",
+        "nights": 3,
+        "price_per_night": 2000,
+        "status": "arrived",
+        "passengers": 115
+    },
+    {
+        "booking_uuid": "0b35578a-f5da-4287-b85e-ff48ce99a8f8",
+        "guest": "Dominique",
+        "room_type": "Двухместный",
+        "check_in_date": "18.11.2026",
+        "nights": 7,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 57
+    },
+    {
+        "booking_uuid": "d93966dd-6cd0-4496-96ec-77f56f43052c",
+        "guest": "Wilmer",
+        "room_type": "Семейный",
+        "check_in_date": "10.11.2026",
+        "nights": 1,
+        "price_per_night": 4000,
+        "status": "arrived",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "ad79a8e2-1df1-4a3a-a9a6-ba319c2f4ba5",
+        "guest": "Vilma",
+        "room_type": "Смежный",
+        "check_in_date": "25.11.2026",
+        "nights": 1,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 46
+    },
+    {
+        "booking_uuid": "6a6e9638-4e65-4dba-8cdd-30f551c01b69",
+        "guest": "Patria",
+        "room_type": "Одноместный",
+        "check_in_date": "05.10.2026",
+        "nights": 5,
+        "price_per_night": 2000,
+        "status": "departed",
+        "passengers": 62
+    },
+    {
+        "booking_uuid": "ba85df0a-af47-47d9-89ab-c629087b2fc9",
+        "guest": "Laci",
+        "room_type": "Двухместный",
+        "check_in_date": "16.10.2026",
+        "nights": 5,
+        "price_per_night": 3000,
+        "status": "confirmed",
+        "passengers": 38
+    },
+    {
+        "booking_uuid": "bf9ee047-da85-48ba-b2f4-f8850fcf27a6",
+        "guest": "Freddie",
+        "room_type": "Семейный",
+        "check_in_date": "19.11.2026",
+        "nights": 4,
+        "price_per_night": 4000,
+        "status": "canceled",
+        "passengers": 55
+    },
+    {
+        "booking_uuid": "196f8b9b-c3ad-484e-9571-9f0f61b30dba",
+        "guest": "Garry",
+        "room_type": "Смежный",
+        "check_in_date": "13.11.2026",
+        "nights": 7,
+        "price_per_night": 4500,
+        "status": "confirmed",
+        "passengers": 72
+    },
+    {
+        "booking_uuid": "862bd278-b48a-4b4a-8bf2-16d946e3475c",
+        "guest": "Aiko",
+        "room_type": "Студия",
+        "check_in_date": "01.10.2026",
+        "nights": 2,
+        "price_per_night": 3500,
+        "status": "confirmed",
+        "passengers": 30
+    },
+    {
+        "booking_uuid": "d5c4f97c-d0c0-454d-bda5-38fe79d30c84",
+        "guest": "Garry",
+        "room_type": "Смежный",
+        "check_in_date": "27.11.2026",
+        "nights": 3,
+        "price_per_night": 4500,
+        "status": "arrived",
+        "passengers": 38
+    },
+    {
+        "booking_uuid": "249cb58d-f186-4788-8bc4-be0a5aa30121",
+        "guest": "Bud",
+        "room_type": "Студия",
+        "check_in_date": "28.10.2026",
+        "nights": 3,
+        "price_per_night": 3500,
+        "status": "departed",
+        "passengers": 99
+    },
+    {
+        "booking_uuid": "6f28fb35-2fb2-4201-acc9-e9c7e492a465",
+        "guest": "Creola",
+        "room_type": "Апартаменты",
+        "check_in_date": "22.11.2026",
+        "nights": 2,
+        "price_per_night": 5000,
+        "status": "confirmed",
+        "passengers": 65
+    }
+]
