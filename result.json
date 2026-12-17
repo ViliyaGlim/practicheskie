@@ -1,0 +1,37 @@
+{
+    "room_stats": {
+        "Одноместный": {
+            "booking_count": 29,
+            "average_nights": 4.28
+        },
+        "Двухместный": {
+            "booking_count": 62,
+            "average_nights": 4.15
+        },
+        "Семейный": {
+            "booking_count": 47,
+            "average_nights": 3.98
+        },
+        "Смежный": {
+            "booking_count": 60,
+            "average_nights": 3.45
+        },
+        "Студия": {
+            "booking_count": 56,
+            "average_nights": 3.98
+        },
+        "Апартаменты": {
+            "booking_count": 46,
+            "average_nights": 3.76
+        }
+    },
+    "best_guest": {
+        "guest_name": "Angelika",
+        "total_cost": 78000
+    },
+    "longest_confirmed_booking": {
+        "booking_uuid": "Бронирование: c7ea7672-7146-4aae-93b4-96bd25527d6a",
+        "guest_name": "Laci",
+        "nights": 7
+    }
+}
